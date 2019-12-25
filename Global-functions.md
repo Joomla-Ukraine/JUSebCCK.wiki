@@ -5,6 +5,7 @@ Save data to cck field:
 ```php
 $data  = 'My new string or data';
 $field = 'art_title'; // Demo field for documentation
+
 JUSebCCK\Utils\Data::bind($data, $field, $config, $fields);
 ```
 
