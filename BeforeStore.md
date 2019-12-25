@@ -2,7 +2,7 @@
 
 ### Typo input, texarea and Wysiwyg Editor fields
 
-**Input or textarea fields (text only):**
+Input or textarea fields (text only):
 
 ```php
 JUSebCCK\Events\BeforeStore::typo($config, $fields, 'art_title', 0); // input field
@@ -10,7 +10,7 @@ JUSebCCK\Events\BeforeStore::typo($config, $fields, 'art_title', 0); // input fi
 JUSebCCK\Events\BeforeStore::typo($config, $fields, 'art_metadesc', 0); // texarea field
 ```
 
-**Wysiwyg Editor field (HTML only):**
+Wysiwyg Editor field (HTML only):
 
 ```php
 JUSebCCK\Events\BeforeStore::typo($config, $fields, 'art_html_description');
@@ -18,7 +18,7 @@ JUSebCCK\Events\BeforeStore::typo($config, $fields, 'art_html_description');
 
 ### Check media (video and image)
 
-**Check YouTube or Vimeo video in text:**
+Check YouTube or Vimeo video in text:
 
 ```php
 // art_description - html field
